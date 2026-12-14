@@ -5,6 +5,8 @@ Réalisé dans le cadre de ma 2ème année de classes préparatoires intégrées
 
 L'objectif est d'automatiser le tri d'objets : le système détecte la couleur d'un élément via un capteur optique, le saisit, puis le dépose dans un bac de stockage correspondant. Ce projet démontre des compétences en **électronique embarquée**, **programmation C/C++ (Arduino)** et **mécatronique**.
 
+Résultat : plus de 95 % des objets triés dans le bon bac lors des tests.
+
 ## 🛠️ Caractéristiques Techniques
 * **Contrôleur Central** : Arduino MEGA.
 * **Capteur de Vision** : TCS3200 (Module de reconnaissance de couleurs par fréquence).
@@ -42,8 +44,8 @@ Le logiciel, développé en langage **C sur Arduino IDE**, repose sur une archit
 4. **Gestion de la Sûreté** : Retour à une position de veille (`moveServoStart`) après chaque cycle.
 
 ## 📁 Structure du Dépôt
-* `/src` : Contient le code source principal (`detector3.ino`).
-* `/docs` : Documentation technique et rapport de projet.
+* `/src` : Contient le code source principal (`Detector3.ino`).
+* `/Docs` : Documentation technique et rapport de projet.
 * `/Images` : Photographies du prototype physique et des tests.
 
 ## 🚀 Compétences Valorisées
